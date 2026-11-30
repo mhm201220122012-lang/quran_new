@@ -1,7 +1,7 @@
 {
 "latest_version": "1.0.0",
 "force_update": false,
-"maintenance": false,
+"maintenance": true,
 "maintenance_message": "التطبيق متوقف مؤقتاً للصيانة، يرجى المحاولة لاحقاً.",
 "build_number": 1,
 "download_url_arm64": "https://example.com/arm64",
