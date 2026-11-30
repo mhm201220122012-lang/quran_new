@@ -1,6 +1,8 @@
 {
   "latest_version": "1.0.0",
   "build_number": 1,
-  "download_url": "https://example.com",
+"download_url_arm64": "https://example.com/arm64",
+"download_url_armeabi": "https://example.com/armeabi",
+"download_url_x86_64": "https://example.com/x86",
   "notes": "النسخة الحالية"
 }
