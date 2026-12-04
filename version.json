@@ -1,11 +1,12 @@
 {
-"latest_version": "1.0.0",
-"force_update": false,
-"maintenance": false,
-"maintenance_message": "التطبيق متوقف مؤقتاً للصيانة، يرجى المحاولة لاحقاً.",
-"build_number": 1,
-"download_url_arm64": "https://example.com/arm64",
-"download_url_armeabi": "https://example.com/armeabi",
-"download_url_x86_64": "https://example.com/x86",
-"notes": "النسخة الحالية"
+  "latest_version": "1.0.0",
+  "force_update": false,
+  "maintenance": false,
+  "maintenance_message": "التطبيق متوقف مؤقتاً للصيانة، يرجى المحاولة لاحقاً.",
+  "build_number": 1,
+  "download_url": "https://github.com/mhm201220122012-lang/quran_new/releases/download/v1.0.0/app-release.apk",
+  "download_url_arm64": "https://github.com/mhm201220122012-lang/quran_new/releases/download/v1.0.0/app-release.apk",
+  "download_url_armeabi": "https://github.com/mhm201220122012-lang/quran_new/releases/download/v1.0.0/app-release.apk",
+  "download_url_x86_64": "https://github.com/mhm201220122012-lang/quran_new/releases/download/v1.0.0/app-release.apk",
+  "notes": "النسخة الحالية"
 }
